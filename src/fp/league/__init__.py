@@ -1,0 +1,2 @@
+"""League-level personality profiles."""
+
